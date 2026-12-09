@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3-Tier Task Board | AWS ECS Fargate</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <p class="eyebrow">AWS ECS Fargate &bull; ALB &bull; RDS PostgreSQL</p>
+        <h1>3-Tier Task Board</h1>
+      </div>
+      <div id="health-badge" class="badge badge-loading" title="Backend and database connectivity">
+        Checking API...
+      </div>
+    </header>
+
+    <section class="card">
+      <form id="item-form" class="item-form">
+        <input
+          id="item-input"
+          type="text"
+          maxlength="255"
+          placeholder="Add a task stored in PostgreSQL..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" id="submit-btn">Add Task</button>
+      </form>
+      <p id="error-banner" class="error-banner" hidden></p>
+    </section>
+
+    <section class="card">
+      <div class="list-header">
+        <h2>Tasks</h2>
+        <button type="button" id="refresh-btn" class="secondary-btn">Refresh</button>
+      </div>
+      <ul id="items-list" class="items-list"></ul>
+      <p id="empty-state" class="empty-state" hidden>No tasks yet. Add one above to test persistence.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

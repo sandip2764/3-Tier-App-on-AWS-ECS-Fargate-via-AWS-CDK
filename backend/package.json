@@ -1,0 +1,14 @@
+{
+  "name": "three-tier-backend",
+  "version": "1.0.0",
+  "description": "Minimal Node.js Express REST API with PostgreSQL for 3-tier ECS Fargate app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/server.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.3"
+  }
+}
